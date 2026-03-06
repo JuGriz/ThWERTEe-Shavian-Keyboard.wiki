@@ -1,5 +1,3 @@
-## Installing on XKB 
-
 > [!CAUTION]
 You will need root/admin permissions on your Linux machine to modify the configuration files. <br/> 
 These instructions have worked for me, but I can't guarantee they will work for you, and in the worst case they could make your keyboard unusable. **Proceed with caution.**
