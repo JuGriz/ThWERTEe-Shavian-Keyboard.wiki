@@ -1,5 +1,3 @@
-# INSTALLATION
-
 - Installation guide for XKB on Linux
 
 
