@@ -1,4 +1,4 @@
-![ThWERTEe Mobile Layout Map](images/ThWERTEe_mobile.png)
+![ThWERTEe Mobile Layout Map](https://github.com/JuGriz/ThWERTEe-Shavian-Keyboard/blob/main/images/ThWERTEe_mobile.png)
 
 ## Installing on Heliboard
 
@@ -21,8 +21,8 @@ Switch over to your browser (or however you're accessing this repo), open [ThWER
 Name your layout file at the top; "ThWERTEe" makes the most sense, but you do you. Paste the code in the next text field and press <ins>Save</ins>. 
 
 > [!NOTE]
-If the <ins>Save</ins> button is greyed out and you can't tap it, it means that the code is out of format; go back and re-copy it from the repo. 
-> If you were further customizing the layout on your own, you can also check your formatting for errors [here](https://jsoneditoronline.org/) and/or check [the docs](https://github.com/Helium314/HeliBoard/wiki/2.-Layouts).
+If the <ins>Save</ins> button is greyed out and you can't tap it, it means that the code is out of format; go back and re-copy it from the repo. <br/>
+If you were further customizing the layout on your own, you can also check your formatting for errors [here](https://jsoneditoronline.org/) and/or check [the docs](https://github.com/Helium314/HeliBoard/wiki/2.-Layouts).
 
 6. **Customize the rest of your settings:** <br/>
 Experiment with the layout settings until everything works for you.<br/>
