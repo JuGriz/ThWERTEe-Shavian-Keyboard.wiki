@@ -12,13 +12,13 @@ For my Fedora 42 machine, it's `/usr/share/X11/xkb/`, but the file structure dif
 This directory will be referred to as `[xkb]` for the installation steps.
 
 2. **Put the layout file in the layout folder:** <br/>
-Copy the file `shavian` to `[xkb]/symbols/`. 
+Copy the file [shavian](https://github.com/JuGriz/ThWERTEe-Shavian-Keyboard/blob/main/shavian) to `[xkb]/symbols/`. 
 
 3. **Make a backup of your original `evdev.xml` file:** <br/>
 Copy `[xkb]/rules/evdev.xml` to another folder as a backup (e.g.; Desktop, Documents, etc.). This step is crucial: if you perform these steps incorrectly then your keyboard can easily become unusable, and making it usable again will be _much_ more difficult without a backup.
 
 4. **Insert the addendum code into `evdev.xml`:** <br/>
-Open `[xkb]/rules/evdev.xml`, find the line that says `</layoutList>` (make sure the slash is there), and insert the contents of `add_to_evdev.xml` directly before that line. 
+Open `[xkb]/rules/evdev.xml`, find the line that says `</layoutList>` (make sure the slash is there), and insert the contents of [add_to_evdev.xml](https://github.com/JuGriz/ThWERTEe-Shavian-Keyboard/blob/main/add_to_evdev.xml) directly before that line. 
 
 4. **Restart your computer:** <br/>
 Reboot so the changes are put into effect. (This step may not be necessary depending on your machine and distribution.)
