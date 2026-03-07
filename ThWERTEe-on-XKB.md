@@ -1,7 +1,7 @@
-## Installing on XKB 
-
-#### XKB Layout
+#### XKB Layout Map
 ![ThWERTEe Desktop Layout Map](https://github.com/JuGriz/ThWERTEe-Shavian-Keyboard/blob/main/images/ThWERTEe_desktop.png)
+
+## Installing on XKB 
 
 > [!CAUTION]
 You will need root/admin permissions on your Linux machine to modify the configuration files. <br/> 
